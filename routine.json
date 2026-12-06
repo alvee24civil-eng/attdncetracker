@@ -152,6 +152,152 @@
      "slots": []
     }
    ]
+  },
+  {
+   "from": 3,
+   "days": [
+    {
+     "day": "Saturday",
+     "slots": [
+      {
+       "id": "smwymfnxq0",
+       "code": "MATH 2201",
+       "name": "MNS",
+       "period": "2"
+      },
+      {
+       "id": "smwymgijk1",
+       "code": "HUM 2201",
+       "name": "KF",
+       "period": "3"
+      },
+      {
+       "id": "smwymhg8j2",
+       "code": "CE 2202",
+       "name": "ST/SRP/ASD",
+       "period": "4-6"
+      }
+     ]
+    },
+    {
+     "day": "Sunday",
+     "slots": [
+      {
+       "id": "smwymim1m4",
+       "code": "CE 2214",
+       "name": "MRA",
+       "period": "1-3"
+      },
+      {
+       "id": "smwymjan95",
+       "code": "CE 2201",
+       "name": "MRI",
+       "period": "4"
+      },
+      {
+       "id": "smxc7l8kp0",
+       "code": "CE 2213",
+       "name": "MZI",
+       "period": "5"
+      },
+      {
+       "id": "smxc7lmn71",
+       "code": "CE 2203",
+       "name": "KZ(I)",
+       "period": "6"
+      }
+     ]
+    },
+    {
+     "day": "Monday",
+     "slots": [
+      {
+       "id": "smwyml9h98",
+       "code": "MATH 2201",
+       "name": "MAH",
+       "period": "4"
+      },
+      {
+       "id": "smwymlq749",
+       "code": "CE 2213",
+       "name": "MZI",
+       "period": "5"
+      },
+      {
+       "id": "smwymlx8t10",
+       "code": "CE 2201",
+       "name": "MRI",
+       "period": "6"
+      },
+      {
+       "id": "smxc7medd2",
+       "code": "CE 2202",
+       "name": "ST/SRP/ASD",
+       "period": "7-9"
+      }
+     ]
+    },
+    {
+     "day": "Tuesday",
+     "slots": [
+      {
+       "id": "smxc7n8473",
+       "code": "CE 2213",
+       "name": "MKZ",
+       "period": "2-3"
+      },
+      {
+       "id": "smxc7o1mp5",
+       "code": "HUM 2201",
+       "name": "MMP",
+       "period": "4"
+      },
+      {
+       "id": "smxc7oerd6",
+       "code": "CE 2201",
+       "name": "ST",
+       "period": "6"
+      },
+      {
+       "id": "smxc7oty57",
+       "code": "CE 2220",
+       "name": "ASMZH/MDA/ASD",
+       "period": "7-9"
+      }
+     ]
+    },
+    {
+     "day": "Wednesday",
+     "slots": [
+      {
+       "id": "smwymodsr16",
+       "code": "CE 2201",
+       "name": "ST",
+       "period": "4"
+      },
+      {
+       "id": "smwymom3z17",
+       "code": "MATH 2201",
+       "name": "MAH",
+       "period": "5"
+      },
+      {
+       "id": "smwymov0618",
+       "code": "CE 2203",
+       "name": "BR",
+       "period": "6"
+      }
+     ]
+    },
+    {
+     "day": "Thursday",
+     "slots": []
+    },
+    {
+     "day": "Friday",
+     "slots": []
+    }
+   ]
   }
  ]
 }
